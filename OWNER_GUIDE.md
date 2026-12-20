@@ -22,7 +22,7 @@ All content lives in the `data/` folder on GitHub. To edit: open the file on git
 
 - **`data/experts.json`**: the directory. Each person has a name, title, `spaces` (Advocacy, Education, Innovation), `expertise` tags, `availableFor` (talks, panels, boards, advising, podcast, clinical review), `karlaRating` (1-5, your rating, used to rank), a short bio and an optional link. Replace the entries marked `"sample": true` with real people, **with their permission**.
 - **`data/episodes.json`**: podcast episodes. Add `listenUrl` once an episode is live.
-- **`data/partners.json`**: partner organizations. Fill in the full name and link for WHA.
+- **`data/partners.json`**: partner organizations. Add a website link for Women's Health Advocates (WHA) when you have it.
 
 Tip: copy an existing entry, paste it below, and change the values. Keep the commas and quotes.
 

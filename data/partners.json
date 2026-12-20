@@ -1,6 +1,26 @@
 [
-  { "name": "51&", "url": "https://www.51and.com", "about": "A women's health membership community for midlife women.", "space": "Advocacy" },
-  { "name": "SWHR", "url": "https://swhr.org", "about": "Society for Women's Health Research: advancing women's health through science, policy and education.", "space": "Education" },
-  { "name": "In Women's Health", "url": "https://inwomenshealth.com", "about": "Connecting the women's health innovation community.", "space": "Innovation" },
-  { "name": "WHA", "url": "", "about": "Add the full name and link for WHA in data/partners.json.", "space": "Advocacy" }
+  {
+    "name": "51&",
+    "url": "https://www.51and.com",
+    "about": "A women's health membership community for midlife women.",
+    "space": "Advocacy"
+  },
+  {
+    "name": "SWHR",
+    "url": "https://swhr.org",
+    "about": "Society for Women's Health Research: advancing women's health through science, policy and education.",
+    "space": "Education"
+  },
+  {
+    "name": "In Women's Health",
+    "url": "https://inwomenshealth.com",
+    "about": "Connecting the women's health innovation community.",
+    "space": "Innovation"
+  },
+  {
+    "name": "Women's Health Advocates (WHA)",
+    "url": "",
+    "about": "Advocates working to improve women's health care, research and policy.",
+    "space": "Advocacy"
+  }
 ]
