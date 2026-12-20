@@ -10,8 +10,9 @@ export default function Experts() {
       <div className="container">
         <h1>Expert Directory</h1>
         <p className="muted" style={{ maxWidth: 760 }}>
-          Speakers, board members, advisors and advocates from the Fairy Gyn Mother network. Filter by space and role to
-          find the right person for a talk, panel, board seat or podcast. Want an introduction? Use the Work With Me page.
+          Physicians, licensed professionals, patient advocates and wellness voices in women&apos;s health. Look for the{" "}
+          <strong>Fairy Gyn Mother Recommended</strong> badge for people Dr. Loken knows and vouches for. The directory is
+          open to everyone, so you&apos;ll also find members she hasn&apos;t met yet.
         </p>
         <ExpertDirectory experts={experts} />
       </div>

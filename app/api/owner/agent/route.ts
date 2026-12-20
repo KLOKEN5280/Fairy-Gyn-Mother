@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { askClaude, sanitizeTurns } from "@/lib/claude";
-import { allExperts, episodes, partners } from "@/lib/data";
+import { allExperts, describeExpert, episodes, partners } from "@/lib/data";
 import { isOwner } from "@/lib/owner-auth";
 
 const BASE = `You are the private assistant for Dr. Karla Loken, DO, OB/GYN, FACOOG, Chief Medical Officer and medical affairs and clinical development consultant, known as the "Fairy Gyn Mother". Her brand: connecting across healthcare spaces through Advocacy, Education and Innovation. She hosts The Fairy GYN Mother podcast and runs fairygynmother.org (Instagram @fairygynmother). You are speaking with Karla herself. Be direct, practical and polished. Flag anything you are unsure of (facts about real people, deal terms, credentials) as "verify before use" rather than guessing.`;
@@ -19,7 +19,7 @@ const MODES: Record<string, { label: string; prompt: string; effort: "low" | "me
   directory: {
     label: "Match experts",
     effort: "medium",
-    prompt: `Help Karla match people in her directory to opportunities (talks, panels, boards, advisory roles, clinical review, podcast). Rank candidates best-first with a one-line reason and a 1-10 fit score, and note gaps where nobody in the directory fits so she can recruit. Entries marked [sample] are placeholders.`,
+    prompt: `Help Karla match people in her directory to opportunities (talks, panels, boards, advisory roles, clinical review, podcast). Rank candidates best-first with a one-line reason and a 1-10 fit score, and note gaps where nobody in the directory fits so she can recruit. Entries marked [sample] are placeholders; [private] entries are not on the public site. Weigh Karla's recommendations (Recommended > Known personally > Member) but do not exclude members.`,
   },
   social: {
     label: "Social posts",
@@ -40,10 +40,7 @@ export async function POST(req: Request) {
 
   const context = [
     "DIRECTORY:",
-    ...allExperts.map(
-      (e) =>
-        `- ${e.name}${e.sample ? " [sample]" : ""}${e.public === false ? " [private]" : ""} | ${e.title} | ${e.spaces.join(", ")} | expertise: ${e.expertise.join(", ")} | available: ${e.availableFor.join(", ")} | Karla's rating ${e.karlaRating}/5`,
-    ),
+    ...allExperts.map((e) => `- ${describeExpert(e)}`),
     "EPISODES:",
     ...episodes.map((ep) => `- Ep ${ep.number}: ${ep.title} with ${ep.guest} (${ep.status})`),
     "PARTNERS:",

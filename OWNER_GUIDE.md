@@ -20,7 +20,11 @@ In Vercel open the project > *Settings* > *Domains* > add `fairygynmother.org` a
 
 All content lives in the `data/` folder on GitHub. To edit: open the file on github.com, click the pencil icon, make the change, then *Commit changes*. Vercel republishes automatically in about a minute.
 
-- **`data/experts.json`**: the directory. Each person has a name, title, `spaces` (Advocacy, Education, Innovation), `expertise` tags, `availableFor` (talks, panels, boards, advising, podcast, clinical review), `karlaRating` (1-5, your rating, used to rank), a short bio and an optional link. Replace the entries marked `"sample": true` with real people. Set `"public": true` only for people who have agreed to be listed; `"public": false` keeps someone visible only to your owner console. Never put emails or phone numbers in this file, and keep the repository Private if it holds private entries.
+- **`data/experts.json`**: the directory. Each person has a name, credential, title, `lanes` (P2P, P2Pt, Pt2Pt, LNP, DC, WF), a `specialty` for physicians, `spaces` (Advocacy, Education, Innovation), `topics` (first one is the primary topic; use the wording in `lib/taxonomy.ts`), `availableFor`, a short bio and an optional link.
+  - `endorsement` is how you know them: `"recommended"` shows the **Fairy Gyn Mother Recommended** badge, `"known"` shows **Known personally by Dr. Loken**, and `"member"` is anyone approved through the Join page. Recommended and known people rank first, but members always appear too.
+  - `public`: `true` only for people who agreed to be listed (everyone who applies through Join has agreed). Never put emails or phone numbers in this file.
+  - Replace or delete the entries marked `"sample": true`.
+- **Join applications** arrive by email at info@fairygynmother.org. To approve one, copy an existing entry in `experts.json`, fill in their details, and set `endorsement` to `"member"` (or higher if you know them).
 - **`data/episodes.json`**: podcast episodes. Add `listenUrl` once an episode is live.
 - **`data/partners.json`**: partner organizations. Add a website link for Women's Health Advocates (WHA) when you have it.
 

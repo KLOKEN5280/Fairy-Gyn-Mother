@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { askClaude, sanitizeTurns } from "@/lib/claude";
-import { experts, partners, rankExperts } from "@/lib/data";
+import { describeExpert, experts, partners, rankExperts } from "@/lib/data";
 import { allow } from "@/lib/rate-limit";
 
 const SYSTEM = `You are the Fairy Gyn Mother concierge on the website of Dr. Karla Loken, DO, OB/GYN, FACOOG, known as the "Fairy Gyn Mother" for connecting people across women's health.
@@ -10,6 +10,8 @@ Your job: help visitors find the right people, organizations and resources acros
 How to help:
 - Ask one short clarifying question if the request is vague (what topic, what role: talk, panel, board, advising, podcast; timing).
 - Recommend people from the EXPERT DIRECTORY below, best match first, with one line on why each fits. Never invent people who are not in the directory. Entries marked "sample" are placeholders: say the directory is still being built and suggest contacting Dr. Loken for an introduction.
+- Say when someone is "Fairy Gyn Mother Recommended" or "Known personally by Dr. Loken", but treat directory members fairly: they are welcome matches too. Never imply Dr. Loken endorses a member she has not recommended.
+- Professionals who want to be listed can apply on the Join the Directory page.
 - Recommend organizations from the PARTNER ORGANIZATIONS list when relevant.
 - For introductions, speaking requests or partnerships, point them to the Work With Me page.
 
@@ -34,14 +36,9 @@ export async function POST(req: Request) {
   if (!messages.length) return NextResponse.json({ error: "No message" }, { status: 400 });
 
   const lastUser = [...messages].reverse().find((m) => m.role === "user")?.content ?? "";
-  const ranked = rankExperts({ query: lastUser });
+  const ranked = rankExperts(experts, { query: lastUser });
 
-  const directory = ranked
-    .map(
-      (e) =>
-        `- ${e.name}${e.sample ? " [sample]" : ""} | ${e.title} | spaces: ${e.spaces.join(", ")} | expertise: ${e.expertise.join(", ")} | available for: ${e.availableFor.join(", ")} | match score: ${e.score}\n  ${e.bio}`,
-    )
-    .join("\n");
+  const directory = ranked.map((e) => `- ${describeExpert(e)} | match score: ${e.score}\n  ${e.bio}`).join("\n");
   const orgs = partners.map((p) => `- ${p.name} (${p.space}): ${p.about}${p.url ? ` ${p.url}` : ""}`).join("\n");
 
   try {

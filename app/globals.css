@@ -72,3 +72,12 @@ label { font-weight: 600; }
 .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
 .tab { padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line); background: #fff; cursor: pointer; font: inherit; }
 .tab.active { background: var(--plum); color: #fff; border-color: var(--plum); }
+
+.badge { display: inline-block; font-size: 0.8rem; font-weight: 600; padding: 4px 12px; border-radius: 999px; }
+.badge-recommended { background: var(--plum); color: #fff; }
+.badge-known { background: #fbf3df; color: #7a5b12; border: 1px solid #ecd9a8; }
+.badge-member { background: var(--blush); color: var(--muted); border: 1px solid var(--line); }
+.form-grid { display: grid; gap: 16px; }
+.form-grid label { display: flex; flex-direction: column; gap: 6px; }
+.checks { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.checks label { flex-direction: row; align-items: center; font-weight: 400; gap: 6px; }

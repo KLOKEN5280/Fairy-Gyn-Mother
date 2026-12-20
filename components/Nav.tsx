@@ -6,6 +6,7 @@ const links = [
   { href: "/connect", label: "Connect" },
   { href: "/ask", label: "Ask the Concierge" },
   { href: "/work-with-me", label: "Work With Me" },
+  { href: "/join", label: "Join" },
 ];
 
 export default function Nav() {

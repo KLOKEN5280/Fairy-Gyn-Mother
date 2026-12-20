@@ -2,24 +2,14 @@
   {
     "id": "lyndsey-harper",
     "name": "Lyndsey Harper, MD",
+    "credential": "MD",
     "title": "OB/GYN; Founder & CEO, Rosy",
-    "spaces": [
-      "Innovation",
-      "Education"
-    ],
-    "expertise": [
-      "sexual health",
-      "menopause",
-      "digital health",
-      "physician founders",
-      "fundraising"
-    ],
-    "availableFor": [
-      "talks",
-      "podcast",
-      "advising"
-    ],
-    "karlaRating": 5,
+    "lanes": ["P2P", "P2Pt"],
+    "specialty": "Sexual medicine",
+    "spaces": ["Innovation", "Education"],
+    "topics": ["Sexual health", "Menopausal hormone therapy and nonhormonal options", "Women's health innovation and entrepreneurship"],
+    "availableFor": ["talks", "podcast", "advising"],
+    "endorsement": "recommended",
     "bio": "Board-certified OB/GYN, ISSWSH-certified menopause and sexual health specialist, and founder of Rosy. Fairy Gyn Mother Episode 1 guest.",
     "link": "",
     "sample": false,
@@ -28,72 +18,47 @@
   {
     "id": "sample-advocate",
     "name": "Sample: Patient Advocate",
+    "credential": "Patient advocate",
     "title": "Endometriosis patient advocate and nonprofit founder",
-    "spaces": [
-      "Advocacy"
-    ],
-    "expertise": [
-      "endometriosis",
-      "patient voice",
-      "access to care",
-      "policy"
-    ],
-    "availableFor": [
-      "talks",
-      "panels",
-      "patient advisory boards"
-    ],
-    "karlaRating": 4,
-    "bio": "Placeholder entry. Replace with a real advocate from your network (with their permission).",
+    "lanes": ["Pt2Pt"],
+    "specialty": "",
+    "spaces": ["Advocacy"],
+    "topics": ["Endometriosis", "Chronic pelvic pain", "Health equity / underserved populations"],
+    "availableFor": ["talks", "panels", "content collaboration"],
+    "endorsement": "known",
+    "bio": "Placeholder entry. Replace with a real advocate who has agreed to be listed.",
     "link": "",
     "sample": true,
     "public": true
   },
   {
-    "id": "sample-clinician",
-    "name": "Sample: Academic OB/GYN",
-    "title": "Associate Professor, preventive women's health",
-    "spaces": [
-      "Education",
-      "Advocacy"
-    ],
-    "expertise": [
-      "screening",
-      "health equity",
-      "clinical review",
-      "medical education"
-    ],
-    "availableFor": [
-      "boards",
-      "talks",
-      "clinical review"
-    ],
-    "karlaRating": 4,
-    "bio": "Placeholder entry. Replace with a real clinician from your network (with their permission).",
+    "id": "sample-menopause-physician",
+    "name": "Sample: Menopause Physician Educator",
+    "credential": "DO",
+    "title": "OB/GYN and MSCP-certified menopause clinician",
+    "lanes": ["P2P", "P2Pt"],
+    "specialty": "Menopause medicine (MSCP)",
+    "spaces": ["Education"],
+    "topics": ["Vasomotor symptoms", "Genitourinary syndrome of menopause (GSM)", "Bone health / osteoporosis"],
+    "availableFor": ["talks", "boards", "clinical review", "podcast"],
+    "endorsement": "recommended",
+    "bio": "Placeholder entry. Replace with a real clinician who has agreed to be listed.",
     "link": "",
     "sample": true,
     "public": true
   },
   {
-    "id": "sample-industry",
-    "name": "Sample: Medical Affairs Leader",
-    "title": "VP Medical Affairs, women's health biotech",
-    "spaces": [
-      "Innovation"
-    ],
-    "expertise": [
-      "medical affairs",
-      "clinical development",
-      "contraception",
-      "menopause therapeutics"
-    ],
-    "availableFor": [
-      "boards",
-      "advising",
-      "panels"
-    ],
-    "karlaRating": 3,
-    "bio": "Placeholder entry. Replace with a real industry leader from your network (with their permission).",
+    "id": "sample-pelvic-pt",
+    "name": "Sample: Pelvic Floor Physical Therapist",
+    "credential": "DPT",
+    "title": "Pelvic floor PT and educator",
+    "lanes": ["LNP"],
+    "specialty": "",
+    "spaces": ["Education", "Innovation"],
+    "topics": ["Postpartum pelvic floor recovery", "Pelvic organ prolapse and incontinence"],
+    "availableFor": ["talks", "content collaboration"],
+    "endorsement": "member",
+    "bio": "Placeholder entry showing an open directory member. Replace or remove.",
     "link": "",
     "sample": true,
     "public": true
