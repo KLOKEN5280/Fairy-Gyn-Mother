@@ -16,6 +16,8 @@ export interface Expert {
   bio: string;
   link: string;
   sample: boolean;
+  /** false = only the owner console sees this person (not the public site or concierge). */
+  public: boolean;
 }
 
 export interface Episode {
@@ -35,7 +37,10 @@ export interface Partner {
   space: Space;
 }
 
-export const experts = expertsJson as Expert[];
+/** Everyone, including private entries. Use only in owner-only code. */
+export const allExperts = expertsJson as Expert[];
+/** People who may appear on the public site and in the public concierge. */
+export const experts = allExperts.filter((e) => e.public !== false);
 export const episodes = episodesJson as Episode[];
 export const partners = partnersJson as Partner[];
 

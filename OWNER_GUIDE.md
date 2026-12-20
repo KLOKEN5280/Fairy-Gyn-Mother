@@ -20,7 +20,7 @@ In Vercel open the project > *Settings* > *Domains* > add `fairygynmother.org` a
 
 All content lives in the `data/` folder on GitHub. To edit: open the file on github.com, click the pencil icon, make the change, then *Commit changes*. Vercel republishes automatically in about a minute.
 
-- **`data/experts.json`**: the directory. Each person has a name, title, `spaces` (Advocacy, Education, Innovation), `expertise` tags, `availableFor` (talks, panels, boards, advising, podcast, clinical review), `karlaRating` (1-5, your rating, used to rank), a short bio and an optional link. Replace the entries marked `"sample": true` with real people, **with their permission**.
+- **`data/experts.json`**: the directory. Each person has a name, title, `spaces` (Advocacy, Education, Innovation), `expertise` tags, `availableFor` (talks, panels, boards, advising, podcast, clinical review), `karlaRating` (1-5, your rating, used to rank), a short bio and an optional link. Replace the entries marked `"sample": true` with real people. Set `"public": true` only for people who have agreed to be listed; `"public": false` keeps someone visible only to your owner console. Never put emails or phone numbers in this file, and keep the repository Private if it holds private entries.
 - **`data/episodes.json`**: podcast episodes. Add `listenUrl` once an episode is live.
 - **`data/partners.json`**: partner organizations. Add a website link for Women's Health Advocates (WHA) when you have it.
 

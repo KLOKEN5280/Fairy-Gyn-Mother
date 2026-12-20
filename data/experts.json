@@ -3,48 +3,99 @@
     "id": "lyndsey-harper",
     "name": "Lyndsey Harper, MD",
     "title": "OB/GYN; Founder & CEO, Rosy",
-    "spaces": ["Innovation", "Education"],
-    "expertise": ["sexual health", "menopause", "digital health", "physician founders", "fundraising"],
-    "availableFor": ["talks", "podcast", "advising"],
+    "spaces": [
+      "Innovation",
+      "Education"
+    ],
+    "expertise": [
+      "sexual health",
+      "menopause",
+      "digital health",
+      "physician founders",
+      "fundraising"
+    ],
+    "availableFor": [
+      "talks",
+      "podcast",
+      "advising"
+    ],
     "karlaRating": 5,
     "bio": "Board-certified OB/GYN, ISSWSH-certified menopause and sexual health specialist, and founder of Rosy. Fairy Gyn Mother Episode 1 guest.",
     "link": "",
-    "sample": false
+    "sample": false,
+    "public": true
   },
   {
     "id": "sample-advocate",
     "name": "Sample: Patient Advocate",
     "title": "Endometriosis patient advocate and nonprofit founder",
-    "spaces": ["Advocacy"],
-    "expertise": ["endometriosis", "patient voice", "access to care", "policy"],
-    "availableFor": ["talks", "panels", "patient advisory boards"],
+    "spaces": [
+      "Advocacy"
+    ],
+    "expertise": [
+      "endometriosis",
+      "patient voice",
+      "access to care",
+      "policy"
+    ],
+    "availableFor": [
+      "talks",
+      "panels",
+      "patient advisory boards"
+    ],
     "karlaRating": 4,
     "bio": "Placeholder entry. Replace with a real advocate from your network (with their permission).",
     "link": "",
-    "sample": true
+    "sample": true,
+    "public": true
   },
   {
     "id": "sample-clinician",
     "name": "Sample: Academic OB/GYN",
     "title": "Associate Professor, preventive women's health",
-    "spaces": ["Education", "Advocacy"],
-    "expertise": ["screening", "health equity", "clinical review", "medical education"],
-    "availableFor": ["boards", "talks", "clinical review"],
+    "spaces": [
+      "Education",
+      "Advocacy"
+    ],
+    "expertise": [
+      "screening",
+      "health equity",
+      "clinical review",
+      "medical education"
+    ],
+    "availableFor": [
+      "boards",
+      "talks",
+      "clinical review"
+    ],
     "karlaRating": 4,
     "bio": "Placeholder entry. Replace with a real clinician from your network (with their permission).",
     "link": "",
-    "sample": true
+    "sample": true,
+    "public": true
   },
   {
     "id": "sample-industry",
     "name": "Sample: Medical Affairs Leader",
     "title": "VP Medical Affairs, women's health biotech",
-    "spaces": ["Innovation"],
-    "expertise": ["medical affairs", "clinical development", "contraception", "menopause therapeutics"],
-    "availableFor": ["boards", "advising", "panels"],
+    "spaces": [
+      "Innovation"
+    ],
+    "expertise": [
+      "medical affairs",
+      "clinical development",
+      "contraception",
+      "menopause therapeutics"
+    ],
+    "availableFor": [
+      "boards",
+      "advising",
+      "panels"
+    ],
     "karlaRating": 3,
     "bio": "Placeholder entry. Replace with a real industry leader from your network (with their permission).",
     "link": "",
-    "sample": true
+    "sample": true,
+    "public": true
   }
 ]
